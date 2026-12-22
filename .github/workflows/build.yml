@@ -1,0 +1,45 @@
+name: build-installer
+
+on:
+  push:
+    tags: ["v*"]          # git tag v1.0.0 && git push --tags  -> соберёт установщик и приложит к релизу
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Зависимости
+        run: pip install -r requirements.txt pyinstaller
+      - name: PyInstaller (onedir)
+        run: >
+          pyinstaller --noconfirm --clean --onedir --windowed --name AuroraLauncher
+          --icon assets/icon.ico --add-data "assets;assets" --add-data "examples;examples" --add-data "TERMS.txt;." --hidden-import winreg --hidden-import ctypes.wintypes
+          --collect-all winsdk launcher.py
+      - name: Версия
+        id: v
+        shell: pwsh
+        run: |
+          $v = if ($env:GITHUB_REF -like 'refs/tags/v*') { $env:GITHUB_REF_NAME.TrimStart('v') } else { '0.0.0' }
+          "version=$v" >> $env:GITHUB_OUTPUT
+      - name: Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "C:\Program Files (x86)\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DMyAppVersion=${{ steps.v.outputs.version }}" installer\AuroraLauncher.iss
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AuroraLauncher-Setup
+          path: installer_out/*.exe
+      - name: Релиз
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: installer_out/*.exe

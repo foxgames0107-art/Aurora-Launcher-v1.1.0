@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+node_modules/
+target/
+.venv/
+.idea/
+.vscode/
+Thumbs.db
+installer_out/

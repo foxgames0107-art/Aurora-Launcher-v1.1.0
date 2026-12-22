@@ -1,0 +1,67 @@
+﻿AURORA LAUNCHER — TERMS OF USE / УСЛОВИЯ ИСПОЛЬЗОВАНИЯ
+=======================================================
+
+ENGLISH
+-------
+1. As is. Aurora Launcher is provided "as is", without warranty of any kind. You use it at your own risk. The authors
+   are not liable for any damage, data loss, account bans or other consequences of using the software.
+
+2. No affiliation. Aurora Launcher is an independent project. It is not affiliated with, endorsed or sponsored by
+   Valve (Steam), Epic Games, GOG, Blizzard (Battle.net), Discord, Microsoft, Google, Spotify, Yandex, BitTorrent
+   (uTorrent) or any game publisher. All names, logos and trademarks belong to their respective owners and are used
+   only to identify the source of a game or app.
+
+3. Scripts and anti-cheat. The Scripts feature can send keyboard and mouse input. Many online games (for example
+   Fortnite/Easy Anti-Cheat, Valorant, CS2 on protected servers) forbid or detect automation, and using scripts there can
+   get your account banned. Do not use scripts to cheat or to break a game's rules. You are solely responsible for what
+   your scripts do.
+
+4. Overlay. The overlay uses a global hotkey, reads titles of open windows and the system media session (to show what
+   is playing), and can take screenshots. It does not inject code into games and does not read game memory. It may not
+   be displayed over games in exclusive fullscreen mode.
+
+5. Privacy. There is no telemetry and no account. Your data stays on your computer:
+   %APPDATA%\AuroraLauncher (settings, notes, reminders, scripts, library overrides) and %TEMP%\AuroraLauncher
+   (cache, logs). The only network traffic made by the launcher itself is downloading cover images from the Steam CDN.
+
+6. Lawful use. The "Torrent" label is only a tag for your own library. The launcher does not download, share or
+   distribute games or any copyrighted content. Use it only with software you are entitled to use.
+
+7. Third-party software. Python, Qt/PySide6 and other libraries are licensed by their authors under their own terms.
+   Source code of Aurora Launcher is distributed under the license in the LICENSE file.
+
+8. Changes. These terms may be updated with new versions. If you do not agree with them, do not install or use the
+   software.
+
+РУССКИЙ
+-------
+1. «Как есть». Aurora Launcher предоставляется «как есть», без каких-либо гарантий. Вы используете его на свой риск.
+   Авторы не отвечают за ущерб, потерю данных, блокировки аккаунтов и любые другие последствия использования.
+
+2. Нет связи с компаниями. Aurora Launcher — независимый проект. Он не связан с Valve (Steam), Epic Games, GOG,
+   Blizzard (Battle.net), Discord, Microsoft, Google, Spotify, Яндексом, BitTorrent (uTorrent) и издателями игр и
+   не одобрен ими. Все названия, логотипы и товарные знаки принадлежат их владельцам и используются только для
+   обозначения источника игры или приложения.
+
+3. Скрипты и античит. Функция «Скрипты» может отправлять нажатия клавиш и движения мыши. Во многих сетевых играх
+   (например, Fortnite/Easy Anti-Cheat, Valorant, CS2 на защищённых серверах) автоматизация запрещена или
+   обнаруживается, и использование скриптов может привести к блокировке аккаунта. Не используйте скрипты для читов и
+   нарушения правил игр. За действия ваших скриптов отвечаете только вы.
+
+4. Оверлей. Оверлей использует глобальную горячую клавишу, читает заголовки открытых окон и системную медиа-сессию
+   (чтобы показать, что играет), и может делать скриншоты. Он не внедряет код в игры и не читает их память. Поверх игр
+   в эксклюзивном полноэкранном режиме он может не отображаться.
+
+5. Конфиденциальность. Телеметрии и аккаунта нет. Данные остаются на вашем компьютере: %APPDATA%\AuroraLauncher
+   (настройки, заметки, напоминания, скрипты, правки библиотеки) и %TEMP%\AuroraLauncher (кэш, логи). Единственный
+   сетевой трафик самого лаунчера — загрузка обложек с CDN Steam.
+
+6. Законное использование. Метка «Торрент» — лишь тег в вашей библиотеке. Лаунчер ничего не скачивает и не
+   раздаёт, не распространяет игры и защищённый авторским правом контент. Используйте только то ПО, на которое у вас
+   есть права.
+
+7. Сторонние компоненты. Python, Qt/PySide6 и другие библиотеки распространяются по лицензиям их авторов. Исходный код
+   Aurora Launcher распространяется по лицензии из файла LICENSE.
+
+8. Изменения. Условия могут обновляться вместе с новыми версиями. Если вы не согласны с ними, не устанавливайте и не
+   используйте программу.
